@@ -1,0 +1,94 @@
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* TABLETS */
+
+@media (max-width: 992px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .app-sidebar {
+        width: 220px;
+    }
+
+    .page-content {
+        padding: 22px;
+    }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 768px) {
+
+    .app-header {
+        padding: 15px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .navbar-menu {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .main-navbar {
+        padding: 10px;
+    }
+
+    .app-sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .page-content {
+        padding: 15px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-form .form-control {
+        max-width: 100%;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 400px) {
+
+    .sidebar-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+        font-size: 21px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}
